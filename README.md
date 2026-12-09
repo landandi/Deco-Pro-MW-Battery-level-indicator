@@ -9,8 +9,7 @@ XPPen Deco Pro MW의 배터리 잔량을 펜 아이콘과 함께 양쪽 모니�
 
 Deco Pro MW를 블루투스로 연결하고 XPPen 드라이버 4.0.19에서 테스트했습니다.
 
-Download : https://github.com/landandi/Deco-Pro-MW-Battery-level-indicator/raw/refs/heads/main/DecoProBatteryTray-source.zip
-
+Download : https://github.com/landandi/Deco-Pro-MW-Battery-level-indicator/raw/refs/heads/main/DecoProBatteryTray.exe
 ## Build and controls
 
 Run `build.cmd` on Windows, then launch `DecoProBatteryTray.exe`. Right-click the battery display to refresh the reading, toggle **Show pen icon**, or exit. Unchecking **Show pen icon** leaves the percentage visible.
